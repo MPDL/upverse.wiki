@@ -1,4 +1,5 @@
-# UpVerse
+# UpVerse Installation & Usage
+
 UpVerse is the desktop application that allows you to upload files from your local device to the Edmond repository using a graphical interface. This short manual is intended to guide you through the process of installing and uploading your first files on Windows. The whole process is also visualised in a screencast.
 
 ## Screencast
