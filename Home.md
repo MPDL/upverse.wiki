@@ -7,7 +7,7 @@ https://github.com/MPDL/upverse/assets/5524896/a3d06f8b-f803-41b6-be2d-91c085f6a
 
 
 ## Installation
-The latest version of Upverse can be found in the [Github repository](https://github.com/MPDL/upverse). The download file can be found by clicking on the latest release in the "Releases" tab on the right. The file contains versions of UpVerse for different operating systems. Selecting the appropriate system starts the download in your browser.
+The latest version of Upverse can be found in the [Github repository](https://github.com/MPDL/upverse/releases). It contains versions of UpVerse for different operating systems. Selecting the appropriate system starts the download in your browser.
 ## Setting the API token and repository link
 Once you have finished downloading and opened Upverse, you need to enter the API ("Application Programming Interface") token for the user. The API token for your account can be found on Edmond. After logging into your Edmond account, open the Account tab in the top right corner. There you will find "API Token" where the token is created.
 
