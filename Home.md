@@ -17,7 +17,7 @@ Once you have finished downloading and opened Upverse, you need to enter the API
 
 The generated token can now be copied to Upverse. More information about the API can be found in the [Dataverse documentation](https://guides.dataverse.org/en/latest/api/).
 
-As well as your personal token, you also need to include the repository URL. Copy the following into the field: https://edmond.mpdl.mpg.de. You can then save the information and close the window. If you ever want to change the token, it's always possible to reopen the settings window under **Settings** in the **UpVerse** tab at the top left in the main window.
+As well as your personal token, you also need to include the repository URL. Copy the following into the field: https://edmond.mpg.de. You can then save the information and close the window. If you ever want to change the token, it's always possible to reopen the settings window under **Settings** in the **UpVerse** tab at the top left in the main window.
 ## Uploading files
 In order to upload files and data to your repository, open the main window. 
 
